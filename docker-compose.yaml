@@ -4,7 +4,7 @@ services:
     image: nawa:latest
     command: uvicorn api.main:app --host 0.0.0.0 --port 8000
     # No host port here: on Coolify the proxy routes to the container, and host
-    # port 8000 belongs to Coolify itself. docker-compose.override.yml publishes
+    # port 8000 belongs to Coolify itself. docker-compose.override.yaml publishes
     # it locally.
     expose:
       - "8000"

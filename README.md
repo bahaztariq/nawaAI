@@ -310,8 +310,8 @@ nawaAI/
 ├── config.py               # all hyperparameters
 ├── requirements.txt
 ├── Dockerfile              # CPU image: Python + PyTorch + code
-├── docker-compose.yml      # web + train services, bind-mounted data/checkpoints
-├── docker-compose.override.yml  # local-only: publishes port 8000
+├── docker-compose.yaml     # web + train services, bind-mounted data/checkpoints
+├── docker-compose.override.yaml  # local-only: publishes port 8000
 ├── .dockerignore
 ├── README.md               # this guide
 ├── GUIDE.md                # original scaffold curriculum (background reading)
