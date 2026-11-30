@@ -1,0 +1,6 @@
+# Loaded automatically by `docker compose` on your machine, not by Coolify
+# (which passes its compose file explicitly). Publishes the chat UI locally.
+services:
+  web:
+    ports:
+      - "8000:8000"
