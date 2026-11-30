@@ -1,0 +1,12 @@
+# Development-only dependencies. Install with:
+#   uv pip install -r requirements-dev.txt
+#
+# Not needed to run the model, the trainer, or the API.
+
+# Testing
+pytest>=8.3
+# FastAPI/Starlette async endpoints are tested through anyio's pytest plugin,
+# which ships with anyio (already installed as a transitive dependency).
+
+# Linting / formatting (optional but keeps the codebase consistent)
+ruff>=0.7

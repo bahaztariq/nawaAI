@@ -1,5 +1,10 @@
 # Building Pebble: A Step-by-Step Guide
 
+> **Note:** this is the original scaffold curriculum, kept for background reading.
+> The finished implementation and the practical, up-to-date guide are in
+> [`README.md`](README.md). Some statements below ("every file is empty") are no
+> longer true.
+
 This document is the curriculum for this project. It explains **every topic you will touch**, what each thing *is*, why it exists, and **how to implement it yourself**. It deliberately contains **no finished code** — every file in this repo is empty on purpose. Use this as a reference while you write your own versions.
 
 Read it in order the first time. After that, use it as a lookup table.

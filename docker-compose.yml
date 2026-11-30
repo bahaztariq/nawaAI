@@ -1,0 +1,24 @@
+services:
+  web:
+    build: .
+    image: nawa:latest
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./checkpoints:/app/checkpoints
+    user: "${NAWA_UID:-1000}:${NAWA_GID:-1000}"
+    restart: unless-stopped
+
+  train:
+    build: .
+    image: nawa:latest
+    profiles: ["train"]
+    command: python scripts/train.py
+    volumes:
+      - ./data:/app/data
+      - ./checkpoints:/app/checkpoints
+    user: "${NAWA_UID:-1000}:${NAWA_GID:-1000}"
+    environment:
+      OMP_NUM_THREADS: "8"

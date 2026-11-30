@@ -1,9 +1,15 @@
 __pycache__/
 .ipynb_checkpoints/
 .venv/
+.pytest_cache/
+.ruff_cache/
 *.pyc
 .DS_Store
 .env
 logs/
 checkpoints/*.pt
+checkpoints/*.json
+checkpoints/*.log
 data/*.txt
+data/*.bin
+data/*.json
